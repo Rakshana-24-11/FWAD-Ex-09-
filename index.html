@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVibe 2026 - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="frame-container">
+        <header class="hero-header">
+            <span class="badge">DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING</span>
+            <h1>CodeVibe 2026 Symposium</h1>
+            <p>National Level Technical Fest • Register now to reserve your spot</p>
+        </header>
+
+        <main class="card-frame">
+            <h2>Attendee Registration</h2>
+            <form id="registrationForm" novalidate>
+                <div class="input-group">
+                    <label for="fullName">Attendee Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g., Rakshana Priya P A" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="email">College / Personal Email *</label>
+                        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Contact Number (10 Digits) *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="9876543210" maxlength="10" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="deptYear">Department & Year *</label>
+                        <select id="deptYear" name="deptYear" required>
+                            <option value="">-- Select Department & Year --</option>
+                            <option value="BE CSE - I Year">B.E. CSE - I Year</option>
+                            <option value="BE CSE - II Year">B.E. CSE - II Year</option>
+                            <option value="BE CSE - III Year">B.E. CSE - III Year</option>
+                            <option value="BE CSE - IV Year">B.E. CSE - IV Year</option>
+                            <option value="Other">Other Department</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="eventSelect">Select Event Track *</label>
+                        <select id="eventSelect" name="eventSelect" required>
+                            <option value="">-- Choose an Event --</option>
+                            <option value="UI/UX Figma Design Sprint">UI/UX Figma Design Sprint</option>
+                            <option value="Full-Stack Web Hackathon">Full-Stack Web Hackathon</option>
+                            <option value="AI & Prompt Engineering">AI & Prompt Engineering</option>
+                            <option value="Competitive Coding">Competitive Coding</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn">Complete Registration</button>
+            </form>
+
+            <div id="confirmationBox" class="confirmation hidden"></div>
+        </main>
+
+        <footer class="footer-frame">
+            <p>Designed & Developed by <strong>Rakshana Priya P A</strong> • B.E. CSE</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
