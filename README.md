@@ -1,42 +1,25 @@
-Ex-09- Event Registration using Figma
+# Ex-09: Event Registration using Figma
 
-AIM:
+## AIM
+To design, build, and deploy an event registration web page based on a Figma UI layout.
 
-To design, develop and deploy a web application for event registration using the Figma UI tool.
+## DESIGN STEPS
+* **Step 1:** Create frames to organize screen sections.
+* **Step 2:** Apply column grids for clean alignment.
+* **Step 3:** Add text fields, buttons, and visual elements.
+* **Step 4:** Configure Auto Layout for responsive sizing.
+* **Step 5:** Set up global color and font styles.
+* **Step 6:** Group related components and link interactive states.
+* **Step 7:** Export front-end code from the selected frame.
 
-UI DESIGN TOOL:
-Figma
+## IMPLEMENTATION
+* **index.html:** Registration form for **InnoFest 2026** with fields for name, email, phone, department, year, event choice, and a footer credited to **Rakshana Priya P A (BE CSE)**.
+* **style.css:** Responsive teal-and-slate card layout matching the Figma prototype.
+* **script.js:** Form validation for required inputs, email format, and 10-digit phone numbers with an instant confirmation banner.
 
-DESIGN STEPS:
+## OUTPUT
+<img width="1344" height="756" alt="image_4fef5ac7" src="https://github.com/user-attachments/assets/d7c83ae5-e98f-41e3-a23a-4f47285b0ad0" />
 
-Step 1:
-Use frames to represent screens or sections.
 
-Step 2:
-Add column grids for consistent spacing and alignment.
-
-Step 3:
-Insert shapes, text, buttons, and icons.
-
-Step 4:
-Use Auto Layout for flexible, responsive design.
-
-Step 5:
-Define color, text, and effect styles globally for consistency.
-
-Step 6:
-Name layers logically and group related elements.
-
-Step 6:
-Link frames to show navigation or interactions.
-
-Step 7:
-Select the specific frame while generating code using the Anima plugin.
-
-CODE:
-
-OUTPUT:
-
-RESULT:
-
-The program to design, develop, and deploy a web application for event registration using the Figma UI tool is completed successfully.
+## RESULT
+The event registration web application was designed and deployed successfully.
